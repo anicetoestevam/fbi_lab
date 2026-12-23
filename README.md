@@ -22,7 +22,6 @@
 - [Como Executar](#-como-executar)
 - [Dependências](#-dependências)
 - [Resultados Esperados](#-resultados-esperados)
-- [Autor e Créditos](#-autor-e-créditos)
 - [Licença](#-licença)
 
 ---
@@ -76,18 +75,21 @@ fbi_lab/
 │   ├── fugas_e_prisoes_1000.txt   # 1000 eventos (formato TXT com |)
 │   └── rede_contatos.csv          # 62 contatos da rede
 │
-├── 📂 notebooks/
-│   ├── 01_supervisionado.ipynb    # Notebook 1: Classificação (KNN, RF, SVM, MLP)
-│   └── 02_nao_supervisionado.ipynb # Notebook 2: Clustering (KMeans, PCA, IsolationForest)
-│
-├── 📂 funções (pandas e numpy)/
-│   └── funções.py    
-│
 ├── 📂 entidade e relacionamento/
 │   └── conexoes_fugas_e_prisoes_1000.png          
 │   └── conexoes_fugitivos.png         
 │   └── conexoes_rede_contatos.png       
 │   └── relacionamento_tres_arquivos.png          
+│
+├── 📂 funções (pandas e numpy)/
+│   └── funções.txt    
+├── 📂 funções (pandas e numpy)/
+│   └── funções.txt    
+│
+├── 📂 notebooks/
+│   ├── APRENDIZADO NÃO SUPERVISIONADO (com numpy e pandas).ipynb     # Notebook 2: Clustering (KMeans, PCA, IsolationForest)
+│   └── APRENDIZADO SUPERVISIONADO (com numpy e pandas).ipynb         # Notebook 1: Classificação (KNN, RF, SVM, MLP)
+│
 ├── 📄 README.md                   # Este arquivo
 
 ```   
