@@ -166,7 +166,7 @@ fbi_lab/
 
 ## Aprendizado de Máquina
 
-### Notebook — APRENDIZADO SUPERVISIONADO (com numpy e pandas)
+### Notebook 1 — APRENDIZADO SUPERVISIONADO (com numpy e pandas)
 
 │  X (features)              →  y (rótulo)                      │
 │  ├─ idade                  →  status_binario (0/1)            │
@@ -191,7 +191,7 @@ fbi_lab/
 | SVM (Linear) | ~72% |
 | Rede Neural MLP | ~78% |
 
-### Notebook 2 — Não Supervisionado
+### Notebook 2 — APRENDIZADO NÃO SUPERVISIONADO (com numpy e pandas)
 
 - **KMeans**: agrupa fugitivos em 3 perfis comportamentais
 - **PCA**: reduz 11 features para 2D (visualização)
