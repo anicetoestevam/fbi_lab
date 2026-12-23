@@ -136,7 +136,7 @@ fbi_lab/
 | `confiabilidade` | str | `Alta`, `Média`, `Baixa` |
 | `cobertura_alibi` | str | Descrição do álibi |
 
-> ⚠️ **Nota de integridade:** O `FBI-999` (Dario 'Nimbus' Valente) foi adicionado intencionalmente como **registro órfão** para exercícios de auditoria e detecção de anomalias.
+> **Nota de integridade:** O `FBI-999` (Dario 'Nimbus' Valente) foi adicionado intencionalmente como **registro órfão** para exercícios de auditoria e detecção de anomalias.
 
 ---
 
@@ -167,7 +167,7 @@ fbi_lab/
 ## Aprendizado de Máquina
 
 ### Notebook 1 — APRENDIZADO SUPERVISIONADO (com numpy e pandas)
-
+```
 │  X (features)              →  y (rótulo)                      │
 │  ├─ idade                  →  status_binario (0/1)            │
 │  ├─ ficha_limpa_flag                                          │
@@ -181,7 +181,7 @@ fbi_lab/
 │  ├─ total_recapturas                                          │
 │  └─ confianca_media_evento                                    │
 
-
+```
 **Modelos comparados:**
 | Modelo | Acurácia típica |
 |--------|-----------------|
