@@ -1,0 +1,62 @@
+﻿fugitivo_id,nome_completo,idade,estado_origem,ficha_limpa,passado_criminal,recompensa_usd,status
+FBI-001,Chloe 'Echo' Chen,59,WA,False,Ficha limpa até operação de espionagem corporativa,250000,Foragido
+FBI-002,Hannah 'Vesper' Moreau,47,NV,False,Ficha limpa até operação de espionagem corporativa,50000,Capturado
+FBI-003,Beatriz 'Tango' Kael,56,NY,False,Desvio de verba pública (2017) e lavagem transfronteiriça,500000,Foragido
+FBI-004,Leandro 'Bram' Solberg,41,MA,False,Ficha limpa até operação de espionagem corporativa,500000,Foragido
+FBI-005,Yuki 'Kestrel' Moreau,32,FL,False,Sem registro criminal; suspeito de acobertamento familiar,25000,Capturado
+FBI-006,Yuki 'Ochre' Almeida,51,IL,False,Invasão de infraestrutura portuária (2019); absolvido em 2021,25000,Capturado
+FBI-007,Leandro 'Glass' Haddad,25,WA,False,Fraude em criptoativos (2018); sem condenação violenta,500000,Foragido
+FBI-008,Jonas 'Bram' Okafor,42,MA,False,Ficha limpa até operação de espionagem corporativa,100000,Capturado
+FBI-009,Henrik 'Ledger' Okafor,51,GA,True,Sem condenações anteriores,15000,Capturado
+FBI-010,Elena 'Mirage' Lindqvist,59,NV,False,Invasão de infraestrutura portuária (2019); absolvido em 2021,15000,Capturado
+FBI-011,Hannah 'Vortex' Moreau,43,TX,False,Sem registro criminal; suspeito de acobertamento familiar,15000,Capturado
+FBI-012,Camila 'Velvet' Lindqvist,35,CA,False,Invasão de infraestrutura portuária (2019); absolvido em 2021,25000,Capturado
+FBI-013,Ines 'Cobalt' Tanaka,27,GA,False,Desvio de verba pública (2017) e lavagem transfronteiriça,50000,Foragido
+FBI-014,Zoe 'Sable' Rostova,40,IL,True,Sem condenações anteriores,0,Foragido
+FBI-015,Gideon 'Monarch' Almeida,48,GA,True,Sem condenações anteriores,0,Foragido
+FBI-016,Arthur 'Bram' Tanaka,31,GA,True,Sem condenações anteriores,0,Foragido
+FBI-017,Tariq 'Drift' Chen,53,GA,False,Invasão de infraestrutura portuária (2019); absolvido em 2021,50000,Foragido
+FBI-018,Talia 'Sable' Tanaka,55,TX,False,Ficha limpa até operação de espionagem corporativa,500000,Capturado
+FBI-019,Gideon 'Mirage' Okafor,49,NY,False,Ficha limpa até operação de espionagem corporativa,500000,Capturado
+FBI-020,Elena 'Nyx' Chen,53,NY,False,Invasão de infraestrutura portuária (2019); absolvido em 2021,25000,Capturado
+FBI-021,Sora 'Quill' Mercer,43,CO,False,Sem antecedentes criminais (ex-auditor forense),500000,Foragido
+FBI-022,Bastian 'Monarch' Lindqvist,45,MA,False,Falsificação documental (2014) e contrabando de arte (2020),50000,Capturado
+FBI-023,Darius 'Ledger' Rostova,56,CA,False,Desvio de verba pública (2017) e lavagem transfronteiriça,500000,Capturado
+FBI-024,Darius 'Cobalt' Park,47,IL,False,Desvio de verba pública (2017) e lavagem transfronteiriça,50000,Foragido
+FBI-025,Gideon 'Marrow' Delgado,27,IL,False,Sem registro criminal; suspeito de acobertamento familiar,25000,Foragido
+FBI-026,Lucia 'Cipher' Sterling,34,CA,False,Fraude em criptoativos (2018); sem condenação violenta,25000,Capturado
+FBI-027,Hannah 'Cipher' Mercer,34,FL,False,Sem antecedentes criminais (ex-auditor forense),50000,Capturado
+FBI-028,Ines 'Rook' Park,38,IL,True,Sem condenações anteriores,0,Capturado
+FBI-029,Hannah 'Echo' Kovacs,58,NV,True,Sem condenações anteriores,0,Capturado
+FBI-030,Tariq 'Nyx' Tanaka,39,MA,False,Invasão de infraestrutura portuária (2019); absolvido em 2021,100000,Capturado
+FBI-031,Talia 'Cobalt' Solberg,34,CO,True,Sem condenações anteriores,250000,Capturado
+FBI-032,Lucia 'Cobalt' Delgado,37,FL,False,Desvio de verba pública (2017) e lavagem transfronteiriça,15000,Foragido
+FBI-033,Ines 'Glass' Delgado,29,WA,False,Fraude em criptoativos (2018); sem condenação violenta,100000,Capturado
+FBI-034,Tariq 'Tango' Chen,55,IL,True,Sem condenações anteriores,0,Foragido
+FBI-035,Chloe 'Nyx' Park,54,IL,False,Sem antecedentes criminais (ex-auditor forense),250000,Capturado
+FBI-036,Victor 'Velvet' Okafor,43,MA,False,Falsificação documental (2014) e contrabando de arte (2020),500000,Capturado
+FBI-037,Gideon 'Velvet' Okafor,39,TX,False,Fraude em criptoativos (2018); sem condenação violenta,100000,Capturado
+FBI-038,Lucia 'Echo' Moreau,56,CA,True,Sem condenações anteriores,250000,Capturado
+FBI-039,Rafael 'Velvet' Park,47,IL,False,Sem antecedentes criminais (ex-auditor forense),25000,Foragido
+FBI-040,Hannah 'Vesper' Chen,24,CA,True,Sem condenações anteriores,0,Capturado
+FBI-041,Samuel 'Sable' Kovacs,28,FL,True,Sem condenações anteriores,0,Capturado
+FBI-042,Leandro 'Cinder' Solberg,40,FL,False,Falsificação documental (2014) e contrabando de arte (2020),250000,Capturado
+FBI-043,Darius 'Marrow' Haddad,43,IL,False,Falsificação documental (2014) e contrabando de arte (2020),250000,Capturado
+FBI-044,Camila 'Vesper' Solberg,30,CO,False,Falsificação documental (2014) e contrabando de arte (2020),100000,Capturado
+FBI-045,Henrik 'Marrow' Okafor,38,NV,True,Sem condenações anteriores,0,Capturado
+FBI-046,Leandro 'Glass' Solberg,34,NY,True,Sem condenações anteriores,250000,Capturado
+FBI-047,Samuel 'Vortex' Moreau,36,FL,False,Falsificação documental (2014) e contrabando de arte (2020),100000,Capturado
+FBI-048,Marcus 'Vortex' Delgado,59,CO,False,Fraude em criptoativos (2018); sem condenação violenta,50000,Capturado
+FBI-049,Mireille 'Tango' Delgado,40,IL,True,Sem condenações anteriores,0,Capturado
+FBI-050,Leandro 'Harbor' Kovacs,30,NY,False,Fraude em criptoativos (2018); sem condenação violenta,500000,Capturado
+FBI-051,Tariq 'Monarch' Solberg,38,TX,False,Sem antecedentes criminais (ex-auditor forense),250000,Capturado
+FBI-052,Chloe 'Nyx' Solberg,37,WA,False,Ficha limpa até operação de espionagem corporativa,50000,Capturado
+FBI-053,Hannah 'Vesper' Kovacs,35,WA,False,Falsificação documental (2014) e contrabando de arte (2020),50000,Foragido
+FBI-054,Bastian 'Nyx' Moreau,26,CO,False,Falsificação documental (2014) e contrabando de arte (2020),100000,Capturado
+FBI-055,Hannah 'Monarch' Solberg,41,TX,False,Sem antecedentes criminais (ex-auditor forense),15000,Capturado
+FBI-056,Beatriz 'Quill' Sterling,24,GA,True,Sem condenações anteriores,100000,Foragido
+FBI-057,Chloe 'Quill' Rostova,33,WA,False,Ficha limpa até operação de espionagem corporativa,250000,Foragido
+FBI-058,Lucia 'Monarch' Park,30,MA,False,Ficha limpa até operação de espionagem corporativa,500000,Capturado
+FBI-059,Marcus 'Vortex' Almeida,26,NV,True,Sem condenações anteriores,0,Capturado
+FBI-060,Darius 'Quill' Sterling,46,CA,False,Fraude em criptoativos (2018); sem condenação violenta,50000,Capturado
+FBI-999,Dario 'Nimbus' Valente,38,CO,True,Sem condenações anteriores,50000,Capturado
