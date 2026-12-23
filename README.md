@@ -68,7 +68,7 @@ Este projeto foi desenvolvido como **atividade integradora** do **Bootcamp Desen
 ## Estrutura do Repositório
 
 
-´´´
+```
 
 fbi_lab/
 │
@@ -87,7 +87,7 @@ fbi_lab/
 │
 ├── 📄 README.md                   # Este arquivo
 
-´´´
+```   
 
 ---
 
