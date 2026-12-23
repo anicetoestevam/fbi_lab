@@ -56,12 +56,10 @@ Imagine que você é um **analista de dados do FBI** responsável por investigar
 
 Este projeto foi desenvolvido como **atividade integradora** do **Bootcamp Desenvolvedor(a) Python** do IGTI, cobrindo os 4 módulos do curso:
 
-| Módulo | Tema | Aplicação no FBI Lab |
+| Fase | Tema | Aplicação no FBI Lab |
 |--------|------|----------------------|
-| **Módulo 1** | Fundamentos Python | Variáveis, tipos, loops, funções, dicionários |
-| **Módulo 2** | Análise de Dados | NumPy, Pandas, feature engineering |
-| **Módulo 3** | Aplicações Web | (Extensão futura: dashboard Flask) |
-| **Módulo 4** | Python Avançado | Scikit-learn, KMeans, Isolation Forest, PCA |
+| **Fase 1** | Análise de Dados | NumPy, Pandas, feature engineering |
+| **Fase 2** | Python Avançado | Scikit-learn, KMeans, Isolation Forest, PCA |
 
 ---
 
@@ -82,9 +80,14 @@ fbi_lab/
 │   ├── 01_supervisionado.ipynb    # Notebook 1: Classificação (KNN, RF, SVM, MLP)
 │   └── 02_nao_supervisionado.ipynb # Notebook 2: Clustering (KMeans, PCA, IsolationForest)
 │
-├── 📂 src/
-│   └── utilidades_fbi.py          # Funções reutilizáveis de Pandas/NumPy
+├── 📂 funções (pandas e numpy)/
+│   └── funções.py    
 │
+├── 📂 entidade e relacionamento/
+│   └── conexoes_fugas_e_prisoes_1000.png          
+│   └── conexoes_fugitivos.png         
+│   └── conexoes_rede_contatos.png       
+│   └── relacionamento_tres_arquivos.png          
 ├── 📄 README.md                   # Este arquivo
 
 ```   
