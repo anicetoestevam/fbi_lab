@@ -16,11 +16,10 @@
 - [Contexto Pedagógico](#-contexto-pedagógico)
 - [Estrutura do Repositório](#-estrutura-do-repositório)
 - [Datasets](#-datasets)
-- [Módulos do Bootcamp Aplicados](#-módulos-do-bootcamp-aplicados)
+- [Fases da análise](#-Fases-da-análise)
 - [Aprendizado de Máquina](#-aprendizado-de-máquina)
 - [Funções NumPy e Pandas Utilizadas](#-funções-numpy-e-pandas-utilizadas)
 - [Como Executar](#-como-executar)
-- [Dependências](#-dependências)
 - [Resultados Esperados](#-resultados-esperados)
 - [Licença](#-licença)
 
@@ -141,9 +140,9 @@ fbi_lab/
 
 ---
 
-## 📘 Módulos do Bootcamp Aplicados
+## Fases da análise
 
-### Módulo 1 — Fundamentos
+### Fundamentos
 - ✅ Variáveis e tipos primitivos (`str`, `int`, `float`, `bool`)
 - ✅ Estruturas de dados (`list`, `dict`, `tuple`, `set`)
 - ✅ Laços de repetição (`for`, `while`)
@@ -151,18 +150,13 @@ fbi_lab/
 - ✅ Funções (`def`, `lambda`)
 - ✅ Comentários e boas práticas (PEP 8)
 
-### Módulo 2 — Análise de Dados
+### Fase 1 — Análise de Dados
 - ✅ **NumPy**: arrays, `log1p`, `select`, `where`, `mean`, `std`
 - ✅ **Pandas**: `read_csv`, `groupby`, `agg`, `merge`, `fillna`, `astype`
 - ✅ String methods: `.str.strip()`, `.str.lower()`, `.str.title()`
 - ✅ Indexação booleana e filtragem
 
-### Módulo 3 — Aplicações Web *(extensão futura)*
-- 🔄 Flask para dashboard investigativo
-- 🔄 HTML + Jinja2 para templates
-- 🔄 Formulários GET para filtros
-
-### Módulo 4 — Python Avançado
+### Fase 2 — Python Avançado
 - ✅ **Scikit-learn**: KNN, Decision Tree, Random Forest, SVM, MLP
 - ✅ **Métricas**: accuracy, precision, recall, F1, confusion matrix
 - ✅ **Não supervisionado**: KMeans, PCA, Isolation Forest
@@ -170,11 +164,9 @@ fbi_lab/
 
 ---
 
-## 🤖 Aprendizado de Máquina
+## Aprendizado de Máquina
 
 ### Notebook — APRENDIZADO SUPERVISIONADO (com numpy e pandas)
-
-**Pergunta:** *"Dado o perfil de um fugitivo, ele está FORAGIDO ou CAPTURADO?"*
 
 │  X (features)              →  y (rótulo)                      │
 │  ├─ idade                  →  status_binario (0/1)            │
@@ -199,9 +191,7 @@ fbi_lab/
 | SVM (Linear) | ~72% |
 | Rede Neural MLP | ~78% |
 
-### 🔍 Notebook 2 — Não Supervisionado
-
-**Pergunta:** *"Existem grupos naturais de fugitivos? Quem são os outliers?"*
+### Notebook 2 — Não Supervisionado
 
 - **KMeans**: agrupa fugitivos em 3 perfis comportamentais
 - **PCA**: reduz 11 features para 2D (visualização)
@@ -210,7 +200,7 @@ fbi_lab/
 
 ---
 
-## 🔢 Funções NumPy e Pandas Utilizadas
+## Funções NumPy e Pandas Utilizadas
 
 ### NumPy (8 funções principais)
 
@@ -251,59 +241,69 @@ fbi_lab/
 5. Execute célula por célula com `Shift + Enter`
 
 
-## RESULTADOS DOS MODELOS SUPERVISIONADOS
+## Resultados Esperados
 
+### RESULTADOS DOS MODELOS NÃO SUPERVISIONADOS
 
+```
 1- KNN (5 vizinhos)
    Acurácia : 72.22%
    Precisão : 70.00%
    Recall   : 75.00%
    F1-Score : 72.41%
-
+```
+```
 2- Floresta Randômica
    Acurácia : 83.33%
    Precisão : 80.00%
    Recall   : 87.50%
    F1-Score : 83.56%
+```
 
-3- MELHOR MODELO: Floresta Randômica
-
-- Matriz de Confusão:
+> MELHOR MODELO: Floresta Randômica
+```
+3- Matriz de Confusão:
               Previsto 0  Previsto 1
 Real 0 (Capturado)  8           2
 Real 1 (Foragido)   1           7
+```
 
-- Previsão para novo fugitivo (35 anos, $75k recompensa, 3 fugas):
+> Previsão para novo fugitivo (35 anos, $75k recompensa, 3 fugas):
    Status previsto: FORAGIDO
 
 
-## RESULTADOS DOS MODELOS NÃO SUPERVISIONADOS
+### RESULTADOS DOS MODELOS NÃO SUPERVISIONADOS
 
-1- KMEANS — AGRUPAMENTO NÃO SUPERVISIONADO
-2- K=3 escolhido
+> KMEANS — AGRUPAMENTO NÃO SUPERVISIONADO
 
-3- PERFIL DOS CLUSTERS
+> K=3 escolhido
 
-- Cluster 0 (22 fugitivos):
+> PERFIL DOS CLUSTERS
+```
+1- Cluster 0 (22 fugitivos):
    Idade média       : 42.3 anos
    Recompensa média  : $180,000
    Fugas médias      : 12.5
    Contatos de apoio : 1.2
-
-- Cluster 1 (18 fugitivos):
+```
+```
+2- Cluster 1 (18 fugitivos):
    Idade média       : 35.1 anos
    Recompensa média  : $45,000
    Fugas médias      : 5.3
    Contatos de apoio : 0.8
-
-- Cluster 2 (21 fugitivos):
+```
+```
+3- Cluster 2 (21 fugitivos):
    Idade média       : 48.7 anos
    Recompensa média  : $320,000
    Fugas médias      : 18.9
    Contatos de apoio : 2.1
+```
 
-- ISOLATION FOREST — DETECÇÃO DE ANOMALIAS
-- Anomalias detectadas: 3
+> ISOLATION FOREST — DETECÇÃO DE ANOMALIAS
+> Anomalias detectadas: 3
+
    • FBI-999 — Dario 'Nimbus' Valente
      Recompensa: $50,000 | Fugas: 2 | Contatos de apoio: 1
 
