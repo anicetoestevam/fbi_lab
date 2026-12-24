@@ -37,7 +37,7 @@ Imagine que você é um **analista de dados do FBI** responsável por investigar
 |---------|----------|
 | `fugitivos.csv` | 61 perfis de fugitivos (idade, recompensa, status, ficha criminal) |
 | `fugas_e_prisoes_1000.csv` | 1000 eventos (fugas, prisões, avistamentos, falsos alarmes) |
-| `rede_contatos.csv` | 62 contatos associados aos fugitivos (relação, confiabilidade) |
+| `rede_contatos.csv` | 61 contatos associados aos fugitivos (relação, confiabilidade) |
 
 ### 🚀 O que o projeto faz
 
@@ -68,20 +68,29 @@ Este projeto foi desenvolvido como **atividade integradora** do **Bootcamp Desen
 
 fbi_lab/
 │
-├── 📂 dados/
-│   ├── fugitivos.csv              # 61 perfis de fugitivos
-│   ├── fugas_e_prisoes_1000.csv   # 1000 eventos (formato CSV)
-│   ├── fugas_e_prisoes_1000.txt   # 1000 eventos (formato TXT com |)
-│   └── rede_contatos.csv          # 62 contatos da rede
+├── 📂 UML/
+│   └── UML- DIAGRAMA DE CLASSE (DETALHADO).png
+│   └── UML- DIAGRAMA DE CLASSE (RESUMIDO).png
 │
-├── 📂 entidade e relacionamento/
+├── 📂 dados/
+│   └── fugas_e_prisoes_1000.csv   # 1000 eventos (formato CSV)
+│   └── fugas_e_prisoes_1000.txt   # 1000 eventos (formato TXT com |)
+│   └── fugitivos.csv              # 61 perfis de fugitivos
+│   └── rede_contatos.csv          # 61 contatos da rede
+│
+├── 📂 entidades e relacionamento/
+│   └── DER-Conceitual (chen).png          
+│   └── DER-Físico-fbi-labs.ipynb         
+│   └── DER-Lógico.png       
+│
+├── 📂 funções (pandas e numpy)/
+│   └── Funções (Numpy e Pandas).md    
+│
+├── 📂 mapa visual de arquivos/
 │   └── conexoes_fugas_e_prisoes_1000.png          
 │   └── conexoes_fugitivos.png         
 │   └── conexoes_rede_contatos.png       
 │   └── relacionamento_tres_arquivos.png          
-│
-├── 📂 funções (pandas e numpy)/
-│   └── Funções (Numpy e Pandas).md    
 │
 ├── 📂 notebooks/
 │   ├── APRENDIZADO NÃO SUPERVISIONADO (com numpy e pandas).ipynb     # Notebook 2: Clustering (KMeans, PCA, IsolationForest)
