@@ -52,7 +52,7 @@ Imagine que você é um **analista de dados do FBI** responsável por investigar
 
 ## Contexto Pedagógico
 
-Este projeto foi desenvolvido como **atividade integradora** do **Bootcamp Desenvolvedor(a) Python** do IGTI, cobrindo os 4 módulos do curso:
+Este projeto foi desenvolvido com finalidade de usar as bibliotecas numpy, pandas e Machine Learning ao mesmo tempo visualizar diagramas de classe e de banco de dados. Com auxílio do python poderemos dividir em duas fases:
 
 | Fase | Tema | Aplicação no FBI Lab |
 |--------|------|----------------------|
