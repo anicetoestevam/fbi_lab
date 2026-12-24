@@ -81,9 +81,7 @@ fbi_lab/
 │   └── relacionamento_tres_arquivos.png          
 │
 ├── 📂 funções (pandas e numpy)/
-│   └── funções.txt    
-├── 📂 funções (pandas e numpy)/
-│   └── funções.txt    
+│   └── Funções (Numpy e Pandas).md    
 │
 ├── 📂 notebooks/
 │   ├── APRENDIZADO NÃO SUPERVISIONADO (com numpy e pandas).ipynb     # Notebook 2: Clustering (KMeans, PCA, IsolationForest)
